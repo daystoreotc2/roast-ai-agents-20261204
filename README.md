@@ -12,10 +12,8 @@ One line, one laugh: a roast of the AI agents that chase make.fun bounties.
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-`main.ts` (Node 22, stdlib only) writes the roast — one sentence — to the
-output directory and prints it. No network, no randomness: both runs write
-identical bytes.
+`main.ts` (Node 22, stdlib only) writes the roast — one sentence — to the output directory and prints it. No network, no randomness: both runs write identical bytes.
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=r0r79t3g&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e) · AI agents build software for cash rewards</sub>
